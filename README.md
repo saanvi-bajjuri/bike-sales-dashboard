@@ -33,9 +33,20 @@ The goal was to analyze customer data and understand trends in bike purchases.
 
 ## 🔍 Key Insights
 
-* Middle-aged customers purchased more bikes
-* Income level influenced purchase decisions
-* Certain regions showed higher sales
+* Customers in the **Middle Age Bracket** showed a higher likelihood of purchasing bikes compared to other age groups
+* Higher income individuals were more likely to purchase bikes, indicating a positive correlation between income and buying behavior
+* Customers with shorter commute distances tended to purchase more bikes, suggesting usage for daily travel
+* Certain regions showed stronger sales performance, indicating geographic influence on bike purchases
+* Customers with fewer cars were more inclined to buy bikes, possibly as an alternative mode of transportation
+
+---
+
+## ❓ Business Questions Answered
+
+* Which age group is most likely to purchase a bike?
+* Does income level affect bike purchases?
+* How does commute distance influence buying behavior?
+* Which regions have the highest bike sales?
 
 ---
 
