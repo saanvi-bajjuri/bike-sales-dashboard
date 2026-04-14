@@ -9,7 +9,7 @@ The goal was to analyze customer data and understand trends in bike purchases.
 
 ## 🗂 Dataset
 
-* Name: bike_buyers
+* Name: bike_sales_dataset.xlsx
 * Contains customer demographic and purchase data
 
 ---
@@ -19,7 +19,7 @@ The goal was to analyze customer data and understand trends in bike purchases.
 * Cleaned and formatted raw data
 * Created a new **Age Bracket** column
 * Improved readability of categorical values
-* Name of cleaned dataset: bike_buyers*_*cleaned_dataset
+* Name of cleaned dataset: bike_buyers_cleaned_dataset
 
 ---
 
